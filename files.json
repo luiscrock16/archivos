@@ -1,5 +1,14 @@
 [
   {
+    "name": "Canon_LBP6030_Driver_Windows11.exe",
+    "filename": "Canon_LBP6030_Driver_Windows11.exe",
+    "size_mb": 67.8,
+    "date": "2026-11-28 18:40",
+    "description": "Driver oficial Canon imageCLASS LBP6030 / LBP6030w para Windows 11 (64 bits)",
+    "download_url": "files/Canon_LBP6030_Driver_Windows11.exe",
+    "raw_url": "https://github.com/luiscrock16/archivos/raw/main/files/Canon_LBP6030_Driver_Windows11.exe"
+  },
+  {
     "name": "Tachyon_Laboratory.vrm",
     "filename": "Tachyon_Laboratory.vrm.zip",
     "size_mb": 0.17,
