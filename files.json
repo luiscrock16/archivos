@@ -1,5 +1,14 @@
 [
   {
+    "name": "LEEME_INSTALACION_IMPRESORA.txt",
+    "filename": "LEEME_INSTALACION_IMPRESORA.txt",
+    "size_mb": 0.0,
+    "date": "2026-11-28 18:40",
+    "description": "Guia paso a paso para instalar la impresora Canon LBP6030 en Windows 11",
+    "download_url": "files/LEEME_INSTALACION_IMPRESORA.txt",
+    "raw_url": "https://github.com/luiscrock16/archivos/raw/main/files/LEEME_INSTALACION_IMPRESORA.txt"
+  },
+  {
     "name": "Canon_LBP6030_Driver_Windows11.exe",
     "filename": "Canon_LBP6030_Driver_Windows11.exe",
     "size_mb": 67.8,

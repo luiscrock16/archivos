@@ -1,0 +1,52 @@
+================================================================================
+GUIA DE INSTALACION: IMPRESORA CANON imageCLASS LBP6030 / LBP6030w EN WINDOWS 11
+================================================================================
+
+IMPRESORA: Canon imageCLASS LBP6030 / LBP6030B / LBP6030w
+SISTEMA OPERATIVO: Windows 11 (64 bits)
+DRIVER INCLUIDO: Canon UFR II LT Printer Driver Oficial v21.11
+
+--------------------------------------------------------------------------------
+¡MUY IMPORTANTE ANTES DE EMPEZAR! (REGLA DE ORO DE CANON):
+--------------------------------------------------------------------------------
+NO CONECTES el cable USB de la impresora a la computadora todavia.
+Si ya lo conectaste, desconectalo antes de abrir el instalador.
+El instalador debe registrar primero los controladores en Windows 11;
+luego, el mismo programa te dira exactamente en que segundo debes conectar el cable.
+
+--------------------------------------------------------------------------------
+PASOS PARA LA INSTALACION POR CABLE USB (METODO ESTANDAR):
+--------------------------------------------------------------------------------
+1. Haz doble clic en el archivo descargado:
+      "Canon_LBP6030_Driver_Windows11.exe"
+   (Se extraera de forma automatica creando una carpeta en esa misma ubicacion).
+
+2. Entra en la carpeta extraida ("LBP6030_V2111_WP_EN" o similar).
+
+3. Entra en la subcarpeta "BootUp" y ejecuta "Setup.exe" como Administrador
+   (o ejecuta directamente "Setup.exe" si esta en la raiz).
+
+4. En el asistente de instalacion de Canon:
+   - Selecciona tu idioma (Espanol si esta disponible, o English).
+   - Acepta el acuerdo de licencia.
+   - En tipo de conexion, selecciona: "USB Connection" (Conexion USB).
+
+5. Cuando el asistente te muestre la pantalla pidiendo conectar el dispositivo:
+   - Conecta el cable USB de la impresora a un puerto USB de la computadora.
+   - Enciende la impresora con el boton de encendido frontal.
+   - En 3 a 5 segundos el programa detectara la impresora automaticamente.
+
+6. Haz clic en "Siguiente" o "Finalizar".
+   ¡Listo! Ya podras imprimir cualquier documento seleccionando "Canon LBP6030"
+   desde Word, Excel, PDF o cualquier programa.
+
+--------------------------------------------------------------------------------
+¿TU IMPRESORA ES LA VERSION WI-FI (LBP6030w)?
+--------------------------------------------------------------------------------
+Si compraste el modelo que tiene Wi-Fi ("LBP6030w") y deseas usarla de forma
+inalambrica sin cables:
+- Dentro de la carpeta extraida encontraras la herramienta:
+      "Network_Setting_Tool\CNAN1STK.exe"
+- Abre esa aplicacion primero para sincronizar la impresora con el Wi-Fi de tu casa
+  u oficina siguiendo las instrucciones en pantalla.
+================================================================================
