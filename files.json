@@ -1,5 +1,15 @@
 [
   {
+    "name": "Ruleta Umas.exe",
+    "filename": "Ruleta Umas.exe.zip",
+    "size_mb": 42.5,
+    "date": "2026-12-07 23:13",
+    "description": "Build Windows de Ruleta Umas (version de prueba)",
+    "section": "general",
+    "download_url": "files/Ruleta Umas.exe.zip",
+    "raw_url": "https://github.com/luiscrock16/archivos/raw/main/files/Ruleta Umas.exe.zip"
+  },
+  {
     "name": "LEEME_INSTALACION_IMPRESORA.txt",
     "filename": "LEEME_INSTALACION_IMPRESORA.txt",
     "size_mb": 0.0,
