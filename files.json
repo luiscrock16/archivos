@@ -2,9 +2,9 @@
   {
     "name": "Uma Roulette.exe",
     "filename": "Uma Roulette.exe.zip",
-    "size_mb": 58.27,
-    "date": "2026-12-09 22:44",
-    "description": "Uma Roulette v2.0 - Version Ultraligera Windows (Sprites 2D/3D y luces reducidas)",
+    "size_mb": 63.4,
+    "date": "2026-12-10 09:24",
+    "description": "Uma Roulette v2.1 - Windows Optimizado (LODs, VRAM, oclusion y fusion de mallas)",
     "section": "general",
     "download_url": "files/Uma Roulette.exe.zip",
     "raw_url": "https://github.com/luiscrock16/archivos/raw/main/files/Uma Roulette.exe.zip"
