@@ -1,5 +1,15 @@
 [
   {
+    "name": "DETECTAR_BLUETOOTH.bat",
+    "filename": "DETECTAR_BLUETOOTH.bat",
+    "size_mb": 0.0,
+    "date": "2026-12-09 21:03",
+    "description": "VIT P2402: detecta el chip Bluetooth exacto (Realtek/Atheros/Intel) para elegir el driver correcto",
+    "section": "general",
+    "download_url": "files/DETECTAR_BLUETOOTH.bat",
+    "raw_url": "https://github.com/luiscrock16/archivos/raw/main/files/DETECTAR_BLUETOOTH.bat"
+  },
+  {
     "name": "uma-roulette.apk",
     "filename": "uma-roulette.apk",
     "size_mb": 69.76,
