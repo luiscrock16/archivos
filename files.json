@@ -1,5 +1,15 @@
 [
   {
+    "name": "Pack_Bluetooth_VIT_P2402",
+    "filename": "Pack_Bluetooth_VIT_P2402.zip",
+    "size_mb": 63.3,
+    "date": "2026-12-09 21:10",
+    "description": "Pack completo Bluetooth para VIT P2402 (Realtek RTL8723 + Qualcomm Atheros + Reparador de servicios Windows 10/11)",
+    "section": "general",
+    "download_url": "files/Pack_Bluetooth_VIT_P2402.zip",
+    "raw_url": "https://github.com/luiscrock16/archivos/raw/main/files/Pack_Bluetooth_VIT_P2402.zip"
+  },
+  {
     "name": "DETECTAR_BLUETOOTH.bat",
     "filename": "DETECTAR_BLUETOOTH.bat",
     "size_mb": 0.0,
